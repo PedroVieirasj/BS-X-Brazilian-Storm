@@ -1,0 +1,179 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 12.959141323792487,
+        "y": 7.401771019677997
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 12.452499232677521,
+        "y": 7.1825731623643705
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 8.870339892665475,
+        "y": 7.271967799642218
+      },
+      "prevControl": {
+        "x": 10.083222317059738,
+        "y": 7.571344900146858
+      },
+      "nextControl": {
+        "x": 7.866602837077681,
+        "y": 7.024214280152469
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 8.870339892665475,
+        "y": 4.562325581395348
+      },
+      "prevControl": {
+        "x": 8.922030032914815,
+        "y": 5.54139987019486
+      },
+      "nextControl": {
+        "x": 8.831572995081276,
+        "y": 3.8280332676557434
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 10.525330948121645,
+        "y": 7.401771019677997
+      },
+      "prevControl": {
+        "x": 9.007911738530078,
+        "y": 7.340729728039361
+      },
+      "nextControl": {
+        "x": 10.775128916387672,
+        "y": 7.411819653921773
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 15.538980322003582,
+        "y": 7.401771019677997
+      },
+      "prevControl": {
+        "x": 14.280607963109063,
+        "y": 7.148899321114871
+      },
+      "nextControl": {
+        "x": 15.784080544046475,
+        "y": 7.4510242546430705
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 13.510805008944544,
+        "y": 4.562325581395348
+      },
+      "prevControl": {
+        "x": 13.757561873310943,
+        "y": 4.64682235055682
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.6613333333333324,
+      "rotationDegrees": 1.4744629734073995
+    },
+    {
+      "waypointRelativePos": 1.0,
+      "rotationDegrees": 88.78112476486874
+    },
+    {
+      "waypointRelativePos": 2,
+      "rotationDegrees": 92.20259816176588
+    },
+    {
+      "waypointRelativePos": 3,
+      "rotationDegrees": -178.87669728592448
+    },
+    {
+      "waypointRelativePos": 4,
+      "rotationDegrees": 180.0
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 3.4459459459459465,
+      "maxWaypointRelativePos": 3.614864864864865,
+      "constraints": {
+        "maxVelocity": 0.1,
+        "maxAcceleration": 3.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    },
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 4.020270270270271,
+      "maxWaypointRelativePos": 4.121621621621621,
+      "constraints": {
+        "maxVelocity": 0.1,
+        "maxAcceleration": 3.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    },
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 4.611486486486484,
+      "maxWaypointRelativePos": 5.0,
+      "constraints": {
+        "maxVelocity": 0.1,
+        "maxAcceleration": 3.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 0.5,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -178.5121324711723
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": false
+}

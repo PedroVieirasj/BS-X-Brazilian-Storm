@@ -1,0 +1,180 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 4.0,
+        "y": 7.417996422182468
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 7.104313380281691,
+        "y": 7.212693661971831
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.795279516994633,
+        "y": 6.225429338103757
+      },
+      "prevControl": {
+        "x": 7.7424892002204,
+        "y": 7.6756880291223135
+      },
+      "nextControl": {
+        "x": 7.848139534883721,
+        "y": 4.7732558139534875
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.795279516994633,
+        "y": 4.546100178890876
+      },
+      "prevControl": {
+        "x": 7.831914132379248,
+        "y": 6.0550626118067985
+      },
+      "nextControl": {
+        "x": 7.75645578362495,
+        "y": 2.946969014407621
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 4.164973166368515,
+        "y": 7.417996422182468
+      },
+      "prevControl": {
+        "x": 8.509524647887325,
+        "y": 8.44225352112676
+      },
+      "nextControl": {
+        "x": 2.414176469063615,
+        "y": 7.005234379046117
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.972482394366198,
+        "y": 5.951197183098591
+      },
+      "prevControl": {
+        "x": 1.2332733271348209,
+        "y": 5.951197183098591
+      },
+      "nextControl": {
+        "x": 0.722482394366198,
+        "y": 5.951197183098591
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.0842605633802824,
+        "y": 4.546100178890876
+      },
+      "prevControl": {
+        "x": 1.1236196782713228,
+        "y": 4.979050442692322
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1,
+      "rotationDegrees": -91.66704879152753
+    },
+    {
+      "waypointRelativePos": 3,
+      "rotationDegrees": 179.80898293969938
+    },
+    {
+      "waypointRelativePos": 5.5,
+      "rotationDegrees": 50.38931175997349
+    },
+    {
+      "waypointRelativePos": 5.5,
+      "rotationDegrees": 0.0
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 3.5,
+      "maxWaypointRelativePos": 5.5,
+      "constraints": {
+        "maxVelocity": 0.5,
+        "maxAcceleration": 3.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "AutoIntake",
+      "waypointRelativePos": 0,
+      "endWaypointRelativePos": 2.7002967359050394,
+      "command": null
+    },
+    {
+      "name": "AutoShoot",
+      "waypointRelativePos": 2.9970326409495565,
+      "endWaypointRelativePos": 5.0,
+      "command": null
+    },
+    {
+      "name": "AutoClimbUp",
+      "waypointRelativePos": 3.204747774480707,
+      "endWaypointRelativePos": null,
+      "command": null
+    },
+    {
+      "name": "AutoIndex",
+      "waypointRelativePos": 3.219584569732938,
+      "endWaypointRelativePos": 5.0,
+      "command": null
+    },
+    {
+      "name": "AutoClimbDown",
+      "waypointRelativePos": 5.0,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -179.98535758286084
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}
